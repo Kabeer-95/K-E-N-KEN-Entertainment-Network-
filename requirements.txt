@@ -1,0 +1,6 @@
+streamlit>=1.41.0
+requests>=2.31.0
+Pillow>=10.0.0
+numpy>=1.26.0
+soundfile>=0.12.1
+noisereduce>=3.0.3
